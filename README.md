@@ -160,6 +160,6 @@ Please keep to the project rules: no simulated data, no unnecessary dependencies
 
 ## License
 
-Copyright 2026 Aditya Shelke
+Copyright 2027 Aditya Shelke
 
 Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
